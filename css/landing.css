@@ -1003,3 +1003,17 @@ header nav .nav-links a {
     }
 }
 
+
+/* Medical disclaimer under CTAs */
+.medical-disclaimer {
+    max-width: 640px;
+    margin: 28px auto 0;
+    font-size: 13px;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.85);
+    text-align: center;
+}
+
+.cta-section .medical-disclaimer {
+    color: rgba(255, 255, 255, 0.85);
+}
